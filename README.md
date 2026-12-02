@@ -83,7 +83,7 @@ Hardware tested: **RTX 5070 Ti 16GB** (`CUDA: True`, driver 620.73, CUDA 13.5) �
 ```
 
 ### Author
-Louis — L2 Biology, France. Learning bio-AI with local GPU. Open to L3 internship on AI × protein / clinical genomics. Contact via GitHub Issues.
+Martaud Louis — L2 Biology, France, Nantes. Learning bio-AI with local GPU. Open to L3 internship on AI × protein / clinical genomics. Contact via GitHub Issues.
 
 ### Cite / Credits
 - ESM-2: Lin et al., *Science* 2023
